@@ -1,0 +1,16 @@
+{
+    "name": "taller-gateway",
+    "version": "1.0.0",
+    "description": "Gateway de microservicios para un Amazon Lite - Api Gateway",
+    "scripts": {
+        "typecheck": "tsc --noEmit"
+    },
+    "devDependencies": {
+        "aws-lambda": "^1.0.7",
+        "serverless": "^4.35.0",
+        "typescript": "^6.0.2"
+    },
+    "dependencies": {
+        "jsonwebtoken": "^9.0.3"
+    }
+}
